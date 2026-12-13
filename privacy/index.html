@@ -63,7 +63,7 @@
 <main>
   <header>
     <h1>Privacy Policy — Daylist</h1>
-    <p class="updated">Last updated: 10 September 2026</p>
+    <p class="updated">Last updated: 13 December 2026</p>
   </header>
 
   <p>
@@ -73,29 +73,32 @@
   </p>
 
   <p class="lede">
-    Short version: <strong>your tasks never leave your device.</strong> The app has no account,
-    no server of ours, and no analytics. The only third party involved is Google, which serves an
-    optional ad you can choose to watch.
+    Short version: <strong>we do not receive your tasks.</strong> Daylist has no account, no server
+    of ours, and no in-app analytics. Google serves optional ads as described below.
   </p>
 
   <h2>1. Data you create in the app</h2>
   <p>
     Your tasks, schedules, reminder settings, completion history and app preferences are stored
-    <strong>only on your device</strong>, in the app&rsquo;s private storage. We cannot see this data
-    and it is never uploaded to us or anyone else.
+    in the app&rsquo;s private storage. Android may back up or transfer eligible app data according
+    to your device settings. Daylist does not send your task data to our servers or to our ad provider.
   </p>
   <p>
-    It leaves your device only if <strong>you</strong> choose to use the <strong>Export</strong>
-    feature in Settings, which writes a file to a location you pick. What happens to that file
-    afterwards is up to you.
+    You can also use <strong>Export</strong> in Settings to write a file to a location you pick.
+    What happens to that file afterwards is up to you.
   </p>
-  <p>Uninstalling the app deletes all of this data.</p>
+  <p>Uninstalling removes the app&rsquo;s local data. Android backups and files you exported are managed separately.</p>
+  <p>
+    Daylist saves your theme selection, app palette unlocks, and sound preferences in its private
+    settings. If you choose an audio file, Android gives Daylist access to that file through the
+    system picker. Daylist uses it to preview and play the selected sound and does not upload it.
+  </p>
 
   <h2>2. Advertising (Google AdMob)</h2>
   <p>
     The app shows <strong>one kind of ad</strong>: an optional &ldquo;rewarded&rdquo; ad that you can
-    choose to watch to unlock a widget theme. There are no banner ads and no full-screen ads that
-    interrupt you. Until the first time you tap &ldquo;watch an ad&rdquo;, the Google Mobile Ads SDK
+    choose to watch to unlock a widget theme or an app color palette. There are no banner ads and
+    rewarded ads require your choice to watch. Until the first time you tap &ldquo;watch an ad&rdquo;, the Google Mobile Ads SDK
     is <strong>not started</strong>, no ad is requested, and no advertising identifier is accessed.
   </p>
   <p>
@@ -131,7 +134,8 @@
       <tr><td>Schedule exact alarms</td><td>So reminders and alarms fire at the exact minute you set.</td></tr>
       <tr><td>Full-screen intent</td><td>So an &ldquo;alarm&rdquo;-style reminder can show over the lock screen.</td></tr>
       <tr><td>Run at startup</td><td>To re-schedule your reminders after the phone reboots.</td></tr>
-      <tr><td>Vibrate</td><td>Reminder vibration.</td></tr>
+      <tr><td>Vibrate</td><td>Optional alarm vibration, subject to device settings.</td></tr>
+      <tr><td>Wake lock / foreground media playback</td><td>To keep the CPU awake while the alarm tone starts and plays, including while the screen is locked.</td></tr>
       <tr><td>Internet / network state</td><td>Only used to load a rewarded ad when you ask to watch one.</td></tr>
     </tbody>
   </table>
